@@ -13,6 +13,9 @@ The official Splunk Documentation is located at http://docs.splunk.com/Documenta
 - Passed
     - Extracted prior to the data model and passed into the model from a previous extraction
 
+## Version 8.9.0
+
+[Changes for 8.9.0 from 8.8.0](v8.8.0-v8.9.0-changes.md)
 
 ## Version 8.8.0
 
